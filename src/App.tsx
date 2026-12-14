@@ -18,6 +18,8 @@ import sEnv from './media/sheet-environment.jpg';
 import shamiHero from './media/shami-hero.jpg';
 import shamiCats from './media/shami-categories.jpg';
 import shamiMenu from './media/shami-menu.jpg';
+import shamiAdmin from './media/shami-admin.jpg';
+import shamiAdminInfo from './media/shami-admin-info.jpg';
 import crimeVideo from './media/crime-heist.mp4';
 import crimePoster from './media/crime-poster.jpg';
 
@@ -42,8 +44,8 @@ const projects: { id: string; cls: string; filter: Filter; video: string; poster
     badge: { ar: 'موقع منيو', en: 'Menu site' },
     title: { ar: 'الشامي', en: 'AL SHAMI' },
     desc: {
-      ar: 'مطعم سوري في المنيا منيوه ورقي. عملتله موقع منيو بالعربي: كل الأقسام والأسعار زي المطبوع، بحث، وزرار طلب بالتليفون، عشان الزبون يشوف الأكل والسعر من موبايله.',
-      en: 'A Syrian restaurant in Minya with a printed menu. I built it an Arabic menu site: every section and price as printed, search, and a call-to-order button, so a customer can see the food and the price from their phone.',
+      ar: 'مطعم سوري في المنيا منيوه ورقي. عملتله موقع منيو بالعربي: كل الأقسام والأسعار زي المطبوع، بحث، وزرار طلب بالتليفون، عشان الزبون يشوف الأكل والسعر من موبايله. وجنبه لوحة تحكم صاحب المطعم بيعدّل منها الأصناف والأسعار بنفسه.',
+      en: 'A Syrian restaurant in Minya with a printed menu. I built it an Arabic menu site: every section and price as printed, search, and a call-to-order button, so a customer can see the food and the price from their phone. Behind it sits a dashboard where the owner changes items and prices himself.',
     },
     meta: { ar: 'مشروع شخصي · موقع منيو', en: 'Personal project · menu site' },
     alt: { ar: 'الصفحة الرئيسية لموقع الشامي', en: 'Al Shami menu site home page' },
@@ -90,11 +92,13 @@ const heistSheets: { id: string; img: string; title: L; desc: L; cls: string }[]
 const shamiSheets: { id: string; img: string; title: L; desc: L; cls: string }[] = [
   { id: 'shc', img: shamiCats, cls: 's1', title: { ar: 'أقسام المنيو', en: 'The sections' }, desc: { ar: 'كل قسم بصورته، زي المنيو المطبوع.', en: 'Every section with its photo, like the printed menu.' } },
   { id: 'shm', img: shamiMenu, cls: 's2', title: { ar: 'الأسعار', en: 'The prices' }, desc: { ar: 'كل صنف بسعره، مقسّم على أقسام.', en: 'Every item with its price, split by section.' } },
+  { id: 'sha', img: shamiAdmin, cls: 's3', title: { ar: 'لوحة التحكم', en: 'The dashboard' }, desc: { ar: 'صاحب المطعم بيعدّل الأصناف والأسعار ويعلّم صنف «نفد» بنفسه.', en: 'The owner edits items and prices and marks a dish sold out, himself.' } },
+  { id: 'shb', img: shamiAdminInfo, cls: 's4', title: { ar: 'البيانات والنصوص', en: 'Info and copy' }, desc: { ar: 'العنوان والمواعيد والتليفونات ونصوص الصفحة.', en: 'Address, hours, phones and the page copy.' } },
 ];
 
 const shamiT = {
-  ar: { h: ['الشامي', 'المنيو.'], tag: 'موقع منيو', alt: 'الصفحة الرئيسية لموقع الشامي', p: 'مطعم الشامي في المنيا، مشاوي وشاورما، والمنيو بتاعه ورقي. عملتله موقع منيو بالعربي على الموبايل: نفس أقسام المنيو المطبوع وكل صنف بسعره، بحث سريع، وزرار يطلب بالتليفون. الشغل كان إني أحوّل المنيو الورقي لحاجة الزبون يقدر يستخدمها من موبايله.' },
-  en: { h: ['Al Shami', 'menu.'], tag: 'Menu site', alt: 'Al Shami menu site home page', p: 'Al Shami is a grill and shawarma restaurant in Minya with a printed menu. I built it an Arabic menu site made for a phone: the same sections as the printed menu, every item with its price, search, and a button to call and order. The work was turning the paper menu into something a customer can actually use on their phone.' },
+  ar: { h: ['الشامي', 'المنيو.'], tag: 'موقع منيو', alt: 'الصفحة الرئيسية لموقع الشامي', p: 'مطعم الشامي في المنيا، مشاوي وشاورما، والمنيو بتاعه ورقي. عملتله موقع منيو بالعربي على الموبايل: نفس أقسام المنيو المطبوع وكل صنف بسعره، بحث سريع، وزرار يطلب بالتليفون. وجنبه لوحة تحكم بكلمة سر، صاحب المطعم بيغيّر منها الأصناف والأسعار ويعلّم صنف «نفد» فيختفي من الموقع، ويعدّل التليفونات والمواعيد والنصوص، ويحفظ فيتحدّث الموقع على طول من غير مبرمج.' },
+  en: { h: ['Al Shami', 'menu.'], tag: 'Menu site', alt: 'Al Shami menu site home page', p: 'Al Shami is a grill and shawarma restaurant in Minya with a printed menu. I built it an Arabic menu site made for a phone: the same sections as the printed menu, every item with its price, search, and a button to call and order. Behind it is a dashboard behind a password: the owner changes items and prices, marks a dish sold out so it drops off the site, edits the phones, hours and copy, and saves. The site updates on the spot, with no developer in the loop.' },
 };
 
 const heistT = {
@@ -383,6 +387,9 @@ export function App() {
           <div className="cta">
             <a className="btn or" href="https://files.instinct.com/qikbpzen3o7u" target="_blank" rel="noopener noreferrer">
               {lang === 'ar' ? 'زيارة الموقع' : 'Visit the site'} ↗
+            </a>
+            <a className="btn" href="https://github.com/HabibaEmad83/shami-menu" target="_blank" rel="noopener noreferrer">
+              {lang === 'ar' ? 'الكود على جيت هب' : 'Code on GitHub'} ↗
             </a>
           </div>
           <div className="sheets hsheets">
