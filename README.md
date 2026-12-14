@@ -4,6 +4,8 @@ Source for my portfolio: **[files.instinct.com/il5cecsiadv4-habiba-ai-creative-b
 
 One page, bilingual Arabic and English, Vite + React. It shows three case studies (BŪNŌ, CRIME, Al Shami), a WhatsApp spec ad, what I do, and a way to reach me.
 
+The same build is served by GitHub Pages from `docs/`: **[habibaemad83.github.io/portfolio](https://habibaemad83.github.io/portfolio/)**
+
 ## Run it
 
 Needs Node 18 or newer.
@@ -12,6 +14,7 @@ Needs Node 18 or newer.
 npm install
 npm run dev      # dev server
 npm run build    # static build in dist/
+                 # then copy dist/ over docs/ to publish
 ```
 
 ## How it is built
