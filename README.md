@@ -4,6 +4,8 @@ Source for my portfolio: **[files.instinct.com/il5cecsiadv4-habiba-ai-creative-b
 
 One page, bilingual Arabic and English, Vite + React. It shows three case studies (BŪNŌ, CRIME, Al Shami), a WhatsApp spec ad, what I do, and a way to reach me.
 
+![The portfolio home page](preview.jpg)
+
 The same build is served by GitHub Pages from `docs/`: **[habibaemad83.github.io/portfolio](https://habibaemad83.github.io/portfolio/)**
 
 ## Run it
